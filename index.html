@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>عبير العمري</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+direction:rtl;
+color:#1f2937;
+
+/* خلفية فاتحة متحركة */
+background: linear-gradient(-45deg, #f8fafc, #e0f2fe, #f1f5f9, #bae6fd);
+background-size:400% 400%;
+animation:bg 12s ease infinite;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.container{
+max-width:900px;
+margin:auto;
+padding:40px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+margin-bottom:25px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+animation:fade 1s;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;}
+}
+
+.skills span{
+background:#e0f2fe;
+padding:8px 14px;
+margin:5px;
+display:inline-block;
+border-radius:8px;
+}
+
+.header{
+text-align:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card header">
+<h1>عبير العمري</h1>
+<p>Web Design & Development</p>
+</div>
+
+<div class="card">
+<h2>🌸 نبذة</h2>
+<p>
+مهتمة بتصميم وتطوير مواقع الويب، أمتلك الأساسيات وأسعى لتطوير مهاراتي وبناء مواقع بسيطة وعملية.
+</p>
+</div>
+
+<div class="card">
+<h2>⚡ المهارات</h2>
+<div class="skills">
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript Basics</span>
+</div>
+</div>
+
+<div class="card">
+<h2>🎓 المسار</h2>
+<ul>
+<li>تعلم تصميم وتطوير الويب</li>
+<li>بناء مشاريع بسيطة</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>📞 التواصل</h2>
+<p>📧 abeer aziiz7@gmail.com</p>
+</div>
+
+</div>
+
+</body>
+</html>
